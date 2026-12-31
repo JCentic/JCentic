@@ -12,8 +12,6 @@
 
 Architected manually. Executed agentically. I leverage AI for rapid execution but keep a tight grip on the wheel. My workflow balances strict Markdown-driven prompts with heavy manual code reviews and deep architectural control.
 
-I used to be in a complicated relationship with Laravel and XAMPP. We've since moved on. It's better for both of us.
-
 ```yaml
 status:    Hunting a ghost error in an empty line space.
 open_to:   freelance work and internships.
