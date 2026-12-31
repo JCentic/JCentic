@@ -57,25 +57,6 @@ ojt:       doesn't count. training arc, not endgame.
 
 ---
 
-### Certifications
-
-- [Python Essentials 1](https://www.credly.com/badges/c9488260-446f-4a55-a01f-d77b9303c969/public_url) — Cisco, 2026
-- [AI Fundamentals: Foundations for Understanding AI](https://www.credly.com/badges/71bbbcd5-6d3c-4f3c-9682-911b228c9650/public_url) — Cisco, 2026
-- [Ethical Hacker](https://www.credly.com/badges/a2fcfc1d-0cde-483b-9e4d-16de6b8ae0a9/public_url) — Cisco, 2026
-- [CCNA: Switching, Routing, and Wireless Essentials](https://www.credly.com/badges/423967e6-ac9a-43a1-a66d-9b4779e2ab40/public_url) — Cisco, 2025
-
----
-
-### What's Here
-
-This profile is part portfolio, part learning journal, part evidence that I showed up.
-
-You'll find full-stack systems, capstone work, experiments that taught me things the hard way, and projects that are actually deployed — not just running on localhost with a prayer.
-
-If something looks half-finished, I was probably mid-refactor. Or mid-debug. Same thing.
-
----
-
 ### Currently
 
 - Wrapping up [CyberMorph](https://cyber-morph-portal.vercel.app/), my Godot capstone with a cloud-connected leaderboard and admin dashboard
